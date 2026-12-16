@@ -5,37 +5,38 @@ carne | carne molida vacuno | Carnes Ñuble Carne Molida Chilenaza Congelada 125
 res | posta negra vacuno | Carnicería Propia Posta Negra al Vacío 1.6 kg aprox. | $10490/kg
 cerdo | chuleta de cerdo | Super Cerdo Chuleta Vetada Cerdo Porcionada Super kg | $5790/kg
 merluza | merluza | Cuisine & Co Merluza Filete Congelado 500 g | $6980/kg
-salmon | salmon | Cuisine & Co Nuggets de Salmón Cuisine & Co 400 g | $9725/kg
+salmon | salmon | Cuisine & Co Varita de Salmón Cuisine & Co 400 g | $9975/kg
 atun | atun | Esmeralda Atún Desmenuzado en Agua 104 g drenado, 170 g | $9135/kg
 papa | papas | Frutas y Verduras Propias Papa Malla 2 kg | $1975/kg
 zanahoria | zanahoria | Frutas y Verduras Propias Zanahoria Bolsa 1 kg | $1590/kg
-cebolla | cebolla | Frutas y Verduras Propias Cebolla Malla 3 un. | $617/un
+cebolla | cebolla | Frutas y Verduras Propias Cebolla Granel (1 a 2 un. Apr | $1950/kg
 tomate | tomate | Frutas y Verduras Propias Tomate Larga Vida Granel (1 a | $2090/kg
-zapallo | zapallo | Frutas y Verduras Propias Zapallo Italiano 1 un. | $910/un
-choclo | choclo | Huercasa Choclo Cocido 2 un. | $1295/un
+zapallo | zapallo | Minuto Verde Zapallo en Cubos Minuto Verde 500 g | $3300/kg
+choclo | choclo | Minuto Verde Choclo Congelado Minuto Verde 100% Natural | $3380/kg
 brocoli | brocoli | SIN RESULTADOS
-espinaca | espinaca | Carozzi Pasta Tallarín N°87 Carozzi Espinaca 400 g | $3050/kg
-pimenton | pimenton | Minuto Verde Mix Pimentón Minuto Verde 150 g | $6800/kg
+brocoli | brócoli | SIN RESULTADOS
+espinaca | espinaca | Agrosano Espinaca Bolsa 500 g | $3380/kg
+pimenton | pimenton | Costa Mermelada Costa Crackelet Pimentón 110 g | $12455/kg
 palta | palta | Frutas y Verduras Propias Palta Hass Malla 1 kg | $3590/kg
 platano | platano | Frutas y Verduras Propias Plátano Extra Granel (5 a 6 u | $1490/kg
 arroz | arroz grado 1 | Máxima Arroz Grado 2 Máxima Grano Largo Angosto 1 kg | $950/kg
 fideos | fideos espagueti | Máxima Spaghetti N° 5 Máxima 400 g | $1325/kg
-lentejas | lentejas | Iansa Agro Lentejas Iansa Agro Listas 230 g drenado, 39 | $2513/kg
-porotos | porotos | Iansa Agro Porotos Rojos Listos 230 g Drenado, 390 g Ne | $1960/kg
-negros | porotos negros | SIN RESULTADOS
-garbanzos | garbanzos | Iansa Agro Garbanzos Iansa Agro Listos 230 g drenado | $2513/kg
+lentejas | lentejas | Cuisine & Co Lentejas 6 mm Cuisine & Co 1 kg | $2690/kg
+porotos | porotos | Cuisine & Co Porotos Español Cuisine & Co 1 kg | $2590/kg
+negros | porotos negros | Cuisine & Co Porotos Negros Cuisine & Co 1 kg | $2200/kg
+garbanzos | garbanzos | Cuisine & Co Garbanzos Pelados 1 kg | $2890/kg
 avena | avena | Vivo Avena Vivo Instantánea Bolsa 500 g | $1980/kg
 quinoa | quinoa | Cuisine & Co Quinoa Tricolor Cuisine & Co 250 g | $7560/kg
 pan | pan de molde | Ideal Pan de Molde Ideal Protein Integral 430 g | $5465/kg
-nueces | nueces | Savory Helado Danky Nogatonga Manjar con Nueces 125 ml | $6325/l
+nueces | nueces | Castaño Brownie Castaño con Nueces 4 un. 248 g | $14073/kg
 tofu | tofu | Shen Tofu Shen Envasado Trozo 500 g | $11380/kg
 huevo | huevos | Santa Marta Huevos Medianos Santa Marta 30 un. | $230/un
 leche | leche entera | Cuisine & Co Leche Cuisine & Co Entera 1 L | $990/l
 queso | queso gauda | Calo Queso Gauda Calo Laminado Granel | $8800/kg
 chorizo | chorizo | San Jorge Chorizos San Jorge 800 g | $5113/kg
-limon | limon | Benedictino Agua Gasificada Benedictino Limón 1.5 L | $630/l
-tortillas | tortillas | Cuisine & Co Tortilla Pack Fiesta 600 g 24 un. | $137/un
+limon | limon | Frutas y Verduras Propias Limón Malla 1 kg | $1590/kg
+tortillas | tortillas | Tía Rosa Tortillas Grandota Tía Rosa XXL 620 g 8 un. | $6113/kg
 hmaiz | harina de maiz precocida | La Criolla Harina de Maíz La Criolla Precocida 1.1 kg | $1591/kg
 harina | harina de trigo | Máxima Harina Máxima 10 kg | $699/kg
 yogur | yoghurt natural | Soprole Yogurt Batido Soprole Natural En Simple 3 Ingre | $2192/kg
-manzana | manzana | Benedictino Agua Gasificada Benedictino Manzana 1.5 L | $630/l
+manzana | manzana | Frutas y Verduras Propias Manzana Jazz Export 1 kg | $2190/kg
