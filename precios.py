@@ -145,14 +145,28 @@ def todo():
         except Exception as e:
             print(f"[{id_}] error en '{consulta}': {e}")
             productos = []
+        for pr in productos:
+            pr["variante"] = consulta
         res.setdefault(id_, []).extend(productos)
         print(f"[{id_}] '{consulta}': {len(productos)} productos")
         if i < len(BUSQUEDAS) - 1:
             time.sleep(random.uniform(*PAUSA))
     salida = {}
     for id_, lista in res.items():
-        unicos = {p["url"]: p for p in lista}.values()
-        salida[id_] = sorted(unicos, key=lambda p: p["precio_unidad"])[:6]
+        por_variante = {}
+        for pr in {x["url"]: x for x in lista}.values():
+            por_variante.setdefault(pr["variante"], []).append(pr)
+        # las 3 opciones más baratas de cada variante (por ejemplo: pechuga, trutro, pollo entero)
+        salida[id_] = [pr for v in por_variante.values() for pr in sorted(v, key=lambda x: x["precio_unidad"])[:3]]
+    lineas = []
+    for id_, consulta, _, _ in BUSQUEDAS:
+        op = [x for x in salida.get(id_, []) if x["variante"] == consulta]
+        if op:
+            m = min(op, key=lambda x: x["precio_unidad"])
+            lineas.append(f"{id_} | {consulta} | {m['nombre'][:55]} | ${m['precio_unidad']}/{m['unidad']}")
+        else:
+            lineas.append(f"{id_} | {consulta} | SIN RESULTADOS")
+    open("resumen.txt", "w", encoding="utf-8").write("\n".join(lineas) + "\n")
     datos = {"actualizado": date.today().isoformat(), "fuente": "santaisabel.cl", "items": salida}
     with open("precios.json", "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, indent=1)
