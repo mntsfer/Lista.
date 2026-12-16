@@ -8,6 +8,7 @@
     "precio": 4761,
     "unidad": "kg",
     "precio_unidad": 5290,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/pechuga-de-pollo-entera-super-pollo-granel/p",
     "variante": "pechuga de pollo"
    },
@@ -16,6 +17,7 @@
     "precio": 6590,
     "unidad": "kg",
     "precio_unidad": 6590,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/pechuga-deshuesada-de-pollo-ariztia-granel-260341-kg/p",
     "variante": "pechuga de pollo"
    },
@@ -24,6 +26,7 @@
     "precio": 2690,
     "unidad": "kg",
     "precio_unidad": 6725,
+    "cantidad": 0.4,
     "url": "https://www.santaisabel.cl/carne-molida-pechu-de-pollo-ariztia-400g-1955041/p",
     "variante": "pechuga de pollo"
    },
@@ -32,6 +35,7 @@
     "precio": 3990,
     "unidad": "kg",
     "precio_unidad": 3990,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/trutro-entero-de-pollo-super-pollo-granel/p",
     "variante": "trutro de pollo"
    },
@@ -40,6 +44,7 @@
     "precio": 3990,
     "unidad": "kg",
     "precio_unidad": 3990,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/trutro-largo-de-pollo-envasado-kg/p",
     "variante": "trutro de pollo"
    },
@@ -48,6 +53,7 @@
     "precio": 3990,
     "unidad": "kg",
     "precio_unidad": 3990,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/trutro-largo-s-marinar-cong-maxima-1kg-1964181/p",
     "variante": "trutro de pollo"
    },
@@ -56,6 +62,7 @@
     "precio": 7180,
     "unidad": "kg",
     "precio_unidad": 3590,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/pollo-entero-ariztia/p",
     "variante": "pollo entero"
    },
@@ -64,6 +71,7 @@
     "precio": 7380,
     "unidad": "kg",
     "precio_unidad": 3690,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/pollo-entero-fresc-2057878-kg/p",
     "variante": "pollo entero"
    }
@@ -74,6 +82,7 @@
     "precio": 790,
     "unidad": "kg",
     "precio_unidad": 6320,
+    "cantidad": 0.125,
     "url": "https://www.santaisabel.cl/molida-chilenaza-cong-125-gr/p",
     "variante": "carne molida vacuno"
    },
@@ -82,6 +91,7 @@
     "precio": 5890,
     "unidad": "kg",
     "precio_unidad": 11780,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/carne-molida-v-10-2073557/p",
     "variante": "carne molida vacuno"
    },
@@ -90,6 +100,7 @@
     "precio": 2990,
     "unidad": "kg",
     "precio_unidad": 11960,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/carne-molida-vacuno-10-grasa-250-gr/p",
     "variante": "carne molida vacuno"
    }
@@ -100,6 +111,7 @@
     "precio": 16784,
     "unidad": "kg",
     "precio_unidad": 10490,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/posta-negra-cat-v-15/p",
     "variante": "posta negra vacuno"
    },
@@ -108,6 +120,7 @@
     "precio": 7797,
     "unidad": "kg",
     "precio_unidad": 25990,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/bistec-de-posta-negra-kg/p",
     "variante": "posta negra vacuno"
    }
@@ -118,6 +131,7 @@
     "precio": 5790,
     "unidad": "kg",
     "precio_unidad": 5790,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/chuleta-vet-cerdo-porc-super-kg-2/p",
     "variante": "chuleta de cerdo"
    },
@@ -126,6 +140,7 @@
     "precio": 4390,
     "unidad": "kg",
     "precio_unidad": 5853,
+    "cantidad": 0.75,
     "url": "https://www.santaisabel.cl/chuleta-centro-750-g-1712073/p",
     "variante": "chuleta de cerdo"
    },
@@ -134,6 +149,7 @@
     "precio": 5890,
     "unidad": "kg",
     "precio_unidad": 5890,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/chuleta-cent-cerdo-porc-super-kg-2/p",
     "variante": "chuleta de cerdo"
    }
@@ -144,6 +160,7 @@
     "precio": 3490,
     "unidad": "kg",
     "precio_unidad": 6980,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/merluza-filete-sin-piel-500g-cuisine-and-co-1964040/p",
     "variante": "merluza"
    },
@@ -152,6 +169,7 @@
     "precio": 3950,
     "unidad": "kg",
     "precio_unidad": 7900,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/merluza-filete-con-piel-500g-cuisine-and-co-1998278/p",
     "variante": "merluza"
    },
@@ -160,6 +178,7 @@
     "precio": 3990,
     "unidad": "kg",
     "precio_unidad": 7980,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/merluza-tempura-a-la-romana-500-g-cuisine-and-co-1785324/p",
     "variante": "merluza"
    }
@@ -170,6 +189,7 @@
     "precio": 3990,
     "unidad": "kg",
     "precio_unidad": 9975,
+    "cantidad": 0.4,
     "url": "https://www.santaisabel.cl/varita-de-salmon-cuisine-and-co-400-g-1997973/p",
     "variante": "salmon"
    },
@@ -178,6 +198,7 @@
     "precio": 2712,
     "unidad": "kg",
     "precio_unidad": 13560,
+    "cantidad": 0.2,
     "url": "https://www.santaisabel.cl/rollito-salmon-la-crianza-200gr-2021700/p",
     "variante": "salmon"
    },
@@ -186,6 +207,7 @@
     "precio": 8950,
     "unidad": "kg",
     "precio_unidad": 17900,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/porciones-salmon-2093982/p",
     "variante": "salmon"
    }
@@ -196,6 +218,7 @@
     "precio": 950,
     "unidad": "kg",
     "precio_unidad": 9135,
+    "cantidad": 0.17,
     "url": "https://www.santaisabel.cl/atun-esmeralda-desmenuzado-en-agua-104-g-drenado-170-g-neto-264701/p",
     "variante": "atun"
    },
@@ -204,6 +227,7 @@
     "precio": 950,
     "unidad": "kg",
     "precio_unidad": 9135,
+    "cantidad": 0.17,
     "url": "https://www.santaisabel.cl/atun-esmeralda-desmenuzado-en-aceite-104-g-drenado-170-g-neto-264700/p",
     "variante": "atun"
    },
@@ -212,6 +236,7 @@
     "precio": 2980,
     "unidad": "kg",
     "precio_unidad": 10912,
+    "cantidad": 0.14,
     "url": "https://www.santaisabel.cl/atun-cuisine-and-co-lomitos-en-agua-91-g-drenado-140-g-neto-2017687/p",
     "variante": "atun"
    }
@@ -222,6 +247,7 @@
     "precio": 3950,
     "unidad": "kg",
     "precio_unidad": 1975,
+    "cantidad": 2.0,
     "url": "https://www.santaisabel.cl/papas-malla-2-kg/p",
     "variante": "papas"
    },
@@ -230,6 +256,7 @@
     "precio": 1095,
     "unidad": "kg",
     "precio_unidad": 2190,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/papas-jumbo-1-kg-6-unidad-aprox-granel/p",
     "variante": "papas"
    },
@@ -238,6 +265,7 @@
     "precio": 7290,
     "unidad": "kg",
     "precio_unidad": 2916,
+    "cantidad": 2.5,
     "url": "https://www.santaisabel.cl/papa-duquesa-2-5kg-2089701/p",
     "variante": "papas"
    }
@@ -248,6 +276,7 @@
     "precio": 1590,
     "unidad": "kg",
     "precio_unidad": 1590,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/zanahoria-1-kg/p",
     "variante": "zanahoria"
    },
@@ -256,6 +285,7 @@
     "precio": 1990,
     "unidad": "kg",
     "precio_unidad": 6633,
+    "cantidad": 0.3,
     "url": "https://www.santaisabel.cl/ensalada-napolitana-dole-bolsa-300-g-repollo-blanco-y-zanahoria/p",
     "variante": "zanahoria"
    },
@@ -264,6 +294,7 @@
     "precio": 5490,
     "unidad": "kg",
     "precio_unidad": 8512,
+    "cantidad": 0.215,
     "url": "https://www.santaisabel.cl/picado-de-posta-nestle-frasco-215-g-con-espinacas-y-semola-etapa-3-2/p",
     "variante": "zanahoria"
    }
@@ -274,6 +305,7 @@
     "precio": 975,
     "unidad": "kg",
     "precio_unidad": 1950,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/cebolla-granel/p",
     "variante": "cebolla"
    },
@@ -282,6 +314,7 @@
     "precio": 2050,
     "unidad": "kg",
     "precio_unidad": 2050,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/cebolla-feria-jumbo-malla-1-kg-8-unidad-aprox/p",
     "variante": "cebolla"
    },
@@ -290,6 +323,7 @@
     "precio": 1125,
     "unidad": "kg",
     "precio_unidad": 2250,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/cebolla-morada-granel/p",
     "variante": "cebolla"
    }
@@ -300,6 +334,7 @@
     "precio": 1045,
     "unidad": "kg",
     "precio_unidad": 2090,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/tomate-larga-vida-granel/p",
     "variante": "tomate"
    },
@@ -308,6 +343,7 @@
     "precio": 1338,
     "unidad": "kg",
     "precio_unidad": 6690,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/tomate-cocktail-variedades-granel-261255-kg/p",
     "variante": "tomate"
    },
@@ -316,6 +352,7 @@
     "precio": 1890,
     "unidad": "kg",
     "precio_unidad": 7560,
+    "cantidad": 0.25,
     "url": "https://www.santaisabel.cl/tomate-coctel-250-g-2/p",
     "variante": "tomate"
    }
@@ -326,6 +363,7 @@
     "precio": 1650,
     "unidad": "kg",
     "precio_unidad": 3300,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/zapallo-en-cubos-minuto-verde-500-g-2/p",
     "variante": "zapallo"
    },
@@ -334,6 +372,7 @@
     "precio": 1290,
     "unidad": "kg",
     "precio_unidad": 12900,
+    "cantidad": 0.1,
     "url": "https://www.santaisabel.cl/semillas-de-zapallo-100-g-cuisine-and-co-1800792/p",
     "variante": "zapallo"
    }
@@ -344,6 +383,7 @@
     "precio": 1690,
     "unidad": "kg",
     "precio_unidad": 3380,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/choclo-minuto-verde-bolsa-500-g-congelado-2/p",
     "variante": "choclo"
    },
@@ -352,6 +392,7 @@
     "precio": 3590,
     "unidad": "kg",
     "precio_unidad": 3590,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/pasta-de-choclo-1-kg-440930/p",
     "variante": "choclo"
    },
@@ -360,6 +401,7 @@
     "precio": 1890,
     "unidad": "kg",
     "precio_unidad": 3780,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/choclo-en-grano-congelado-500-g-cuisine-and-co-1763677/p",
     "variante": "choclo"
    }
@@ -371,6 +413,7 @@
     "precio": 1690,
     "unidad": "kg",
     "precio_unidad": 3380,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/espinaca-jumbo-500-g/p",
     "variante": "espinaca"
    },
@@ -379,6 +422,7 @@
     "precio": 1690,
     "unidad": "kg",
     "precio_unidad": 3380,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/espinaca-cong-cuisine-and-co-500g-1991148/p",
     "variante": "espinaca"
    },
@@ -387,33 +431,37 @@
     "precio": 1450,
     "unidad": "kg",
     "precio_unidad": 5367,
+    "cantidad": 0.09,
     "url": "https://www.santaisabel.cl/compota-manz-pera-esp-zap-cuisine-and-co-90g-1899271/p",
     "variante": "espinaca"
    }
   ],
   "pimenton": [
    {
-    "nombre": "Costa Mermelada Costa Crackelet Pimentón 110 g",
-    "precio": 1370,
-    "unidad": "kg",
-    "precio_unidad": 12455,
-    "url": "https://www.santaisabel.cl/mermelada-crackelet-pimenton-110-gr-1952413/p",
-    "variante": "pimenton"
-   },
-   {
     "nombre": "Cuisine & Co Pasta Untable Cuisine & Co Ave Pimentón 240 g",
     "precio": 3390,
     "unidad": "kg",
     "precio_unidad": 14125,
+    "cantidad": 0.24,
     "url": "https://www.santaisabel.cl/pasta-untable-ave-pimenton-cuisine-and-co-240-g-1975637/p",
     "variante": "pimenton"
    },
    {
-    "nombre": "Buka Mermelada Buka de Pimentón 145 g",
-    "precio": 2290,
+    "nombre": "Daily Fresh Pasta Premium Ave Pimenton 250 g",
+    "precio": 4290,
     "unidad": "kg",
-    "precio_unidad": 15793,
-    "url": "https://www.santaisabel.cl/mermelada-pimenton-2095297/p",
+    "precio_unidad": 17160,
+    "cantidad": 0.25,
+    "url": "https://www.santaisabel.cl/pasta-premium-ave-pimenton-250g-1808108/p",
+    "variante": "pimenton"
+   },
+   {
+    "nombre": "Valle del Norte Aceitunas Rellenas Pimentón Premium 150 g",
+    "precio": 2650,
+    "unidad": "kg",
+    "precio_unidad": 17667,
+    "cantidad": 0.15,
+    "url": "https://www.santaisabel.cl/aceituna-rell-pimenton-v-norte-prem-150g-1683961/p",
     "variante": "pimenton"
    }
   ],
@@ -423,6 +471,7 @@
     "precio": 3590,
     "unidad": "kg",
     "precio_unidad": 3590,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/palta-hass-malla-1-kg/p",
     "variante": "palta"
    },
@@ -431,6 +480,7 @@
     "precio": 3145,
     "unidad": "kg",
     "precio_unidad": 6290,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/palta-hass-jumbo-granel/p",
     "variante": "palta"
    }
@@ -441,6 +491,7 @@
     "precio": 1490,
     "unidad": "kg",
     "precio_unidad": 1490,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/platano-granel/p",
     "variante": "platano"
    },
@@ -449,6 +500,7 @@
     "precio": 995,
     "unidad": "kg",
     "precio_unidad": 1990,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/platano-barraganette-jumbo-1-kg-6-unidades-aprox-granel/p",
     "variante": "platano"
    },
@@ -457,6 +509,7 @@
     "precio": 1050,
     "unidad": "kg",
     "precio_unidad": 2192,
+    "cantidad": 0.12,
     "url": "https://www.santaisabel.cl/yoghurt-batido-soprole-platano-120-g-2/p",
     "variante": "platano"
    }
@@ -467,6 +520,7 @@
     "precio": 950,
     "unidad": "kg",
     "precio_unidad": 950,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/arroz-grado-2-maxima-1-kg-grano-largo-angosto-1223046/p",
     "variante": "arroz grado 1"
    },
@@ -475,6 +529,7 @@
     "precio": 1050,
     "unidad": "kg",
     "precio_unidad": 1050,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/arroz-g2-coliseo-1-2077184/p",
     "variante": "arroz grado 1"
    },
@@ -483,6 +538,7 @@
     "precio": 1250,
     "unidad": "kg",
     "precio_unidad": 1250,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/arroz-largo-fino-1-kg-cuisine-and-co-1845787/p",
     "variante": "arroz grado 1"
    }
@@ -493,6 +549,7 @@
     "precio": 530,
     "unidad": "kg",
     "precio_unidad": 1325,
+    "cantidad": 0.4,
     "url": "https://www.santaisabel.cl/spaghetti-n-5-maxima-400-g-1757440/p",
     "variante": "fideos espagueti"
    },
@@ -501,6 +558,7 @@
     "precio": 1400,
     "unidad": "kg",
     "precio_unidad": 1750,
+    "cantidad": 0.4,
     "url": "https://www.santaisabel.cl/spaghetti-100-trigo-duro-400-g-1922153/p",
     "variante": "fideos espagueti"
    },
@@ -509,6 +567,7 @@
     "precio": 1480,
     "unidad": "kg",
     "precio_unidad": 1850,
+    "cantidad": 0.4,
     "url": "https://www.santaisabel.cl/spaghetti-n-5-lucchetti-bolsa-400-g/p",
     "variante": "fideos espagueti"
    }
@@ -519,6 +578,7 @@
     "precio": 2690,
     "unidad": "kg",
     "precio_unidad": 2690,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/lentejas-6-mm-1-kg-cuisine-and-co-1840316/p",
     "variante": "lentejas"
    },
@@ -527,6 +587,7 @@
     "precio": 2690,
     "unidad": "kg",
     "precio_unidad": 2690,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/lentejas-4-mm-1-kg-cuisine-and-co-1840314/p",
     "variante": "lentejas"
    },
@@ -535,6 +596,7 @@
     "precio": 2690,
     "unidad": "kg",
     "precio_unidad": 2690,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/lentejas-5-mm-1-kg-cuisine-and-co-1840315/p",
     "variante": "lentejas"
    }
@@ -545,6 +607,7 @@
     "precio": 2590,
     "unidad": "kg",
     "precio_unidad": 2590,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/poroto-espanol-1-kg-cuisine-and-co-1840319/p",
     "variante": "porotos"
    },
@@ -553,6 +616,7 @@
     "precio": 2990,
     "unidad": "kg",
     "precio_unidad": 2990,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/poroto-tortola-1-kg/p",
     "variante": "porotos"
    },
@@ -561,6 +625,7 @@
     "precio": 3170,
     "unidad": "kg",
     "precio_unidad": 3170,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/poroto-hallado-col-2077186/p",
     "variante": "porotos"
    }
@@ -571,6 +636,7 @@
     "precio": 2200,
     "unidad": "kg",
     "precio_unidad": 2200,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/poroto-negro-1-kg-cuisine-and-co-1840320/p",
     "variante": "porotos negros"
    },
@@ -579,6 +645,7 @@
     "precio": 2360,
     "unidad": "kg",
     "precio_unidad": 5900,
+    "cantidad": 0.4,
     "url": "https://www.santaisabel.cl/frijoles-refritos-negros-costena-400gr-1880386/p",
     "variante": "porotos negros"
    }
@@ -589,6 +656,7 @@
     "precio": 2890,
     "unidad": "kg",
     "precio_unidad": 2890,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/garbanzos-pelados-1-kg-cuisine-and-co-1840322/p",
     "variante": "garbanzos"
    },
@@ -597,6 +665,7 @@
     "precio": 3050,
     "unidad": "kg",
     "precio_unidad": 3050,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/garbanzos-sin-piel-maxima-1-kg-1607543/p",
     "variante": "garbanzos"
    },
@@ -605,6 +674,7 @@
     "precio": 3390,
     "unidad": "kg",
     "precio_unidad": 3390,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/garbanzo-sin-piel-1-kg/p",
     "variante": "garbanzos"
    }
@@ -615,6 +685,7 @@
     "precio": 990,
     "unidad": "kg",
     "precio_unidad": 1980,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/cereales-avena-2096954/p",
     "variante": "avena"
    },
@@ -623,6 +694,7 @@
     "precio": 1992,
     "unidad": "kg",
     "precio_unidad": 2846,
+    "cantidad": 0.7000000000000001,
     "url": "https://www.santaisabel.cl/cereal-avena-vivo-2076329/p",
     "variante": "avena"
    },
@@ -631,6 +703,7 @@
     "precio": 2250,
     "unidad": "kg",
     "precio_unidad": 3000,
+    "cantidad": 0.75,
     "url": "https://www.santaisabel.cl/avena-instantanea-750-g-cuisine-and-co-1869913/p",
     "variante": "avena"
    }
@@ -641,6 +714,7 @@
     "precio": 1890,
     "unidad": "kg",
     "precio_unidad": 7560,
+    "cantidad": 0.25,
     "url": "https://www.santaisabel.cl/quinoa-tricolor-cuisine-and-co-250-gr-1979592/p",
     "variante": "quinoa"
    },
@@ -649,6 +723,7 @@
     "precio": 1890,
     "unidad": "kg",
     "precio_unidad": 7560,
+    "cantidad": 0.25,
     "url": "https://www.santaisabel.cl/quinoa-natural-cuisine-and-co-250-gr-1979591/p",
     "variante": "quinoa"
    },
@@ -657,43 +732,57 @@
     "precio": 3590,
     "unidad": "kg",
     "precio_unidad": 8975,
+    "cantidad": 0.4,
     "url": "https://www.santaisabel.cl/quinoa-natural-cuisine-and-co-400-gr-1979590/p",
     "variante": "quinoa"
    }
   ],
   "pan": [
    {
-    "nombre": "Ideal Pan de Molde Ideal Protein Integral 430 g",
-    "precio": 2350,
+    "nombre": "Pierre Pan Molde Pierre Blanco XL 700 g",
+    "precio": 1790,
     "unidad": "kg",
-    "precio_unidad": 5465,
-    "url": "https://www.santaisabel.cl/pan-molde-protein-2076506/p",
+    "precio_unidad": 2557,
+    "cantidad": 0.7000000000000001,
+    "url": "https://www.santaisabel.cl/pan-pierre-b700g-2055103/p",
+    "variante": "pan de molde"
+   },
+   {
+    "nombre": "Ideal Pan Molde Ideal Integral XL 770 g",
+    "precio": 2490,
+    "unidad": "kg",
+    "precio_unidad": 3234,
+    "cantidad": 0.77,
+    "url": "https://www.santaisabel.cl/pan-integral-770g-2058350/p",
+    "variante": "pan de molde"
+   },
+   {
+    "nombre": "Ideal Pan Molde Ideal Blanco XL 750 g",
+    "precio": 2490,
+    "unidad": "kg",
+    "precio_unidad": 3320,
+    "cantidad": 0.75,
+    "url": "https://www.santaisabel.cl/m-ideal-bco-xl-750/p",
     "variante": "pan de molde"
    }
   ],
   "nueces": [
    {
-    "nombre": "Castaño Brownie Castaño con Nueces 4 un. 248 g",
-    "precio": 3490,
-    "unidad": "kg",
-    "precio_unidad": 14073,
-    "url": "https://www.santaisabel.cl/brownie-castano-con-nueces-4-un-248-g-2019614/p",
-    "variante": "nueces"
-   },
-   {
-    "nombre": "Castaño Mini Brownie Castaño con Nueces 6 un. 180 g",
-    "precio": 2590,
-    "unidad": "kg",
-    "precio_unidad": 14389,
-    "url": "https://www.santaisabel.cl/mini-brownie-castano-con-nueces-6-un-180-g-2019616/p",
-    "variante": "nueces"
-   },
-   {
     "nombre": "Cuisine & Co Nuez Cuarto 700 g",
     "precio": 13490,
     "unidad": "kg",
     "precio_unidad": 19271,
+    "cantidad": 0.7000000000000001,
     "url": "https://www.santaisabel.cl/nuez-cuarto-700-g-1898595/p",
+    "variante": "nueces"
+   },
+   {
+    "nombre": "Cuisine & Co Nuez Mariposa 200 g",
+    "precio": 4890,
+    "unidad": "kg",
+    "precio_unidad": 24450,
+    "cantidad": 0.2,
+    "url": "https://www.santaisabel.cl/nuez-mariposa-200-g-cuisine-and-co-1800816/p",
     "variante": "nueces"
    }
   ],
@@ -703,6 +792,7 @@
     "precio": 5690,
     "unidad": "kg",
     "precio_unidad": 11380,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/tofu-firme-shen-bandeja-500-grs-1966944/p",
     "variante": "tofu"
    }
@@ -713,6 +803,7 @@
     "precio": 6900,
     "unidad": "un",
     "precio_unidad": 230,
+    "cantidad": 30,
     "url": "https://www.santaisabel.cl/huevos-medianos-santa-marta-30un-2055538/p",
     "variante": "huevos"
    },
@@ -721,6 +812,7 @@
     "precio": 2890,
     "unidad": "un",
     "precio_unidad": 241,
+    "cantidad": 12,
     "url": "https://www.santaisabel.cl/huevos-blancos-grandes-12-un-302670/p",
     "variante": "huevos"
    },
@@ -729,6 +821,7 @@
     "precio": 8500,
     "unidad": "un",
     "precio_unidad": 283,
+    "cantidad": 30,
     "url": "https://www.santaisabel.cl/huevos-grandes-blancos-cintazul-bandeja-30-unid/p",
     "variante": "huevos"
    }
@@ -739,6 +832,7 @@
     "precio": 990,
     "unidad": "l",
     "precio_unidad": 990,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/leche-entera-1-l-cuisine-and-co-1858321/p",
     "variante": "leche entera"
    },
@@ -747,6 +841,7 @@
     "precio": 990,
     "unidad": "l",
     "precio_unidad": 990,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/leche-entera-loncoleche-1-l-1820071/p",
     "variante": "leche entera"
    },
@@ -755,6 +850,7 @@
     "precio": 11880,
     "unidad": "l",
     "precio_unidad": 990,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/pack-12-un-leche-entera-1-l-cuisine-and-co-1858321-pak/p",
     "variante": "leche entera"
    }
@@ -765,6 +861,7 @@
     "precio": 880,
     "unidad": "kg",
     "precio_unidad": 8800,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/queso-gauda-calo-granel/p",
     "variante": "queso gauda"
    },
@@ -773,6 +870,7 @@
     "precio": 900,
     "unidad": "kg",
     "precio_unidad": 9000,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/queso-gauda-laminado-granel/p",
     "variante": "queso gauda"
    },
@@ -781,6 +879,7 @@
     "precio": 916,
     "unidad": "kg",
     "precio_unidad": 9160,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/queso-gauda-kg-2093017-kg/p",
     "variante": "queso gauda"
    }
@@ -791,6 +890,7 @@
     "precio": 4090,
     "unidad": "kg",
     "precio_unidad": 5113,
+    "cantidad": 0.8,
     "url": "https://www.santaisabel.cl/chorizos-san-jorge-800g-1998285/p",
     "variante": "chorizo"
    },
@@ -799,6 +899,7 @@
     "precio": 5450,
     "unidad": "kg",
     "precio_unidad": 5450,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/chorizo-parrillero-pf-1-kg/p",
     "variante": "chorizo"
    },
@@ -807,6 +908,7 @@
     "precio": 3430,
     "unidad": "kg",
     "precio_unidad": 8575,
+    "cantidad": 0.4,
     "url": "https://www.santaisabel.cl/chorizo-parrillero-seleccion-400-g/p",
     "variante": "chorizo"
    }
@@ -817,6 +919,7 @@
     "precio": 1590,
     "unidad": "kg",
     "precio_unidad": 1590,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/limon-jumbo-malla-1-kg/p",
     "variante": "limon"
    },
@@ -825,6 +928,7 @@
     "precio": 1490,
     "unidad": "kg",
     "precio_unidad": 1987,
+    "cantidad": 0.5,
     "url": "https://www.santaisabel.cl/cif-cr-bio-multiuso-limon-bot-750-g-1956147/p",
     "variante": "limon"
    },
@@ -833,6 +937,7 @@
     "precio": 995,
     "unidad": "kg",
     "precio_unidad": 1990,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/limon-granel/p",
     "variante": "limon"
    }
@@ -843,6 +948,7 @@
     "precio": 3790,
     "unidad": "kg",
     "precio_unidad": 6113,
+    "cantidad": 0.62,
     "url": "https://www.santaisabel.cl/tortilla-grandota-620g-tia-rosa/p",
     "variante": "tortillas"
    },
@@ -851,6 +957,7 @@
     "precio": 3590,
     "unidad": "kg",
     "precio_unidad": 6599,
+    "cantidad": 0.544,
     "url": "https://www.santaisabel.cl/tortilla-maxivilla-xxl-pancho-villa-544g-2044086/p",
     "variante": "tortillas"
    },
@@ -859,6 +966,7 @@
     "precio": 3990,
     "unidad": "kg",
     "precio_unidad": 6650,
+    "cantidad": 0.6,
     "url": "https://www.santaisabel.cl/tortillas-mexicanas-pancho-villa-bolsa-200-g-2/p",
     "variante": "tortillas"
    }
@@ -869,6 +977,7 @@
     "precio": 1750,
     "unidad": "kg",
     "precio_unidad": 1591,
+    "cantidad": 1.1,
     "url": "https://www.santaisabel.cl/harina-de-maiz-precocida-la-criolla-1-1-kg-2044649/p",
     "variante": "harina de maiz precocida"
    },
@@ -877,6 +986,7 @@
     "precio": 1960,
     "unidad": "kg",
     "precio_unidad": 1960,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/harina-de-maiz-p-a-n-1-kg/p",
     "variante": "harina de maiz precocida"
    },
@@ -885,6 +995,7 @@
     "precio": 2070,
     "unidad": "kg",
     "precio_unidad": 2070,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/harina-pan-amarilla-1-kg/p",
     "variante": "harina de maiz precocida"
    }
@@ -895,6 +1006,7 @@
     "precio": 6990,
     "unidad": "kg",
     "precio_unidad": 699,
+    "cantidad": 10.0,
     "url": "https://www.santaisabel.cl/harina-max-10kg-2077130/p",
     "variante": "harina de trigo"
    },
@@ -903,6 +1015,7 @@
     "precio": 960,
     "unidad": "kg",
     "precio_unidad": 960,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/harina-maxima-con-polvo-1-kg-1624900/p",
     "variante": "harina de trigo"
    },
@@ -911,6 +1024,7 @@
     "precio": 1000,
     "unidad": "kg",
     "precio_unidad": 1000,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/har-cpol-1k-c-and-co-1899551/p",
     "variante": "harina de trigo"
    }
@@ -921,6 +1035,7 @@
     "precio": 1050,
     "unidad": "kg",
     "precio_unidad": 2192,
+    "cantidad": 0.12,
     "url": "https://www.santaisabel.cl/yogurt-natur-120gr-2055267/p",
     "variante": "yoghurt natural"
    },
@@ -929,6 +1044,7 @@
     "precio": 1050,
     "unidad": "kg",
     "precio_unidad": 2192,
+    "cantidad": 0.12,
     "url": "https://www.santaisabel.cl/yog-nat-frut-120gr-2056628/p",
     "variante": "yoghurt natural"
    },
@@ -937,6 +1053,7 @@
     "precio": 1050,
     "unidad": "kg",
     "precio_unidad": 2192,
+    "cantidad": 0.12,
     "url": "https://www.santaisabel.cl/yog-nat-vain-120gr-2056629/p",
     "variante": "yoghurt natural"
    }
@@ -947,6 +1064,7 @@
     "precio": 2190,
     "unidad": "kg",
     "precio_unidad": 2190,
+    "cantidad": 1.0,
     "url": "https://www.santaisabel.cl/manzana-jazz-export-1-kg-2001060/p",
     "variante": "manzana"
    },
@@ -955,6 +1073,7 @@
     "precio": 1245,
     "unidad": "kg",
     "precio_unidad": 2490,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/manzana-pink-lady-granel-1358098-kg/p",
     "variante": "manzana"
    },
@@ -963,6 +1082,7 @@
     "precio": 1295,
     "unidad": "kg",
     "precio_unidad": 2590,
+    "cantidad": null,
     "url": "https://www.santaisabel.cl/manzana-verde-granel-2/p",
     "variante": "manzana"
    }

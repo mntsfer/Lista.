@@ -12,11 +12,13 @@ zanahoria | zanahoria | Frutas y Verduras Propias Zanahoria Bolsa 1 kg | $1590/k
 cebolla | cebolla | Frutas y Verduras Propias Cebolla Granel (1 a 2 un. Apr | $1950/kg
 tomate | tomate | Frutas y Verduras Propias Tomate Larga Vida Granel (1 a | $2090/kg
 zapallo | zapallo | Minuto Verde Zapallo en Cubos Minuto Verde 500 g | $3300/kg
+zapallo | zapallo camote | SIN RESULTADOS
 choclo | choclo | Minuto Verde Choclo Congelado Minuto Verde 100% Natural | $3380/kg
 brocoli | brocoli | SIN RESULTADOS
 brocoli | brócoli | SIN RESULTADOS
+brocoli | brocoli congelado | SIN RESULTADOS
 espinaca | espinaca | Agrosano Espinaca Bolsa 500 g | $3380/kg
-pimenton | pimenton | Costa Mermelada Costa Crackelet Pimentón 110 g | $12455/kg
+pimenton | pimenton | Cuisine & Co Pasta Untable Cuisine & Co Ave Pimentón 24 | $14125/kg
 palta | palta | Frutas y Verduras Propias Palta Hass Malla 1 kg | $3590/kg
 platano | platano | Frutas y Verduras Propias Plátano Extra Granel (5 a 6 u | $1490/kg
 arroz | arroz grado 1 | Máxima Arroz Grado 2 Máxima Grano Largo Angosto 1 kg | $950/kg
@@ -27,8 +29,8 @@ negros | porotos negros | Cuisine & Co Porotos Negros Cuisine & Co 1 kg | $2200/
 garbanzos | garbanzos | Cuisine & Co Garbanzos Pelados 1 kg | $2890/kg
 avena | avena | Vivo Avena Vivo Instantánea Bolsa 500 g | $1980/kg
 quinoa | quinoa | Cuisine & Co Quinoa Tricolor Cuisine & Co 250 g | $7560/kg
-pan | pan de molde | Ideal Pan de Molde Ideal Protein Integral 430 g | $5465/kg
-nueces | nueces | Castaño Brownie Castaño con Nueces 4 un. 248 g | $14073/kg
+pan | pan de molde | Pierre Pan Molde Pierre Blanco XL 700 g | $2557/kg
+nueces | nueces | Cuisine & Co Nuez Cuarto 700 g | $19271/kg
 tofu | tofu | Shen Tofu Shen Envasado Trozo 500 g | $11380/kg
 huevo | huevos | Santa Marta Huevos Medianos Santa Marta 30 un. | $230/un
 leche | leche entera | Cuisine & Co Leche Cuisine & Co Entera 1 L | $990/l
