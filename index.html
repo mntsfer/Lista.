@@ -114,13 +114,20 @@ const f=()=>S.adults+S.kids*0.6;
 const dec=n=>n.toFixed(1).replace('.',',');
 let PR=null;
 const opts=k=>{const u=ING[k][1];return ((PR&&PR.items&&PR.items[k])||[]).filter(o=>(u==='g'&&o.unidad==='kg')||(u==='ml'&&o.unidad==='l')||(u==='u'&&o.unidad==='un')).sort((a,b)=>a.precio_unidad-b.precio_unidad)};
-const pick1=k=>{const L=opts(k);return L.length?L[Math.min(S.opt[k]||0,L.length-1)]:null};
-const ppu=k=>{const o=pick1(k),u=ING[k][1]==='u';return o?(u?o.precio_unidad:o.precio_unidad/1000):(u?ING[k][2]:ING[k][2]/1000)};
-const cost=(k,q)=>q*ppu(k);
-const itemName=k=>pick1(k)?esc(pick1(k).nombre):ING[k][0];
-const itemUrl=k=>pick1(k)?pick1(k).url:'https://www.santaisabel.cl/busqueda?ft='+encodeURIComponent(ING[k][0].replace(/\s*\(.*\)/,'').toLowerCase());
+const cant=(k,o)=>o.cantidad?(ING[k][1]==='u'?o.cantidad:o.cantidad*1000):0;
+function plan1(k,q){
+ const u=ING[k][1],L=opts(k);
+ if(!L.length)return{o:null,i:-1,n:0,size:0,total:q,cost:q*(u==='u'?ING[k][2]:ING[k][2]/1000)};
+ const A=L.map((o,i)=>{const size=cant(k,o);if(size){const n=Math.ceil(q/size-1e-9);return{o,i,n,size,total:n*size,cost:n*o.precio}}return{o,i,n:0,size:0,total:q,cost:q*(u==='u'?o.precio_unidad:o.precio_unidad/1000)}});
+ if(S.opt[k]!==undefined)return A[Math.min(S.opt[k],A.length-1)];
+ let C=A.filter(x=>!x.size||u==='u'||x.size>=250);if(!C.length)C=A;
+ const ok=C.filter(x=>!x.n||x.n<=4);
+ return (ok.length?ok:C).reduce((a,b)=>b.cost<a.cost?b:a)}
+const cost=(k,q)=>plan1(k,q).cost;
+const itemUrl=(k,p)=>p.o?p.o.url:'https://www.santaisabel.cl/busqueda?ft='+encodeURIComponent(ING[k][0].replace(/\s*\(.*\)/,'').toLowerCase());
 const chOpt=(k,v)=>{S.opt[k]=+v;R()};
-function selOpt(k){const L=opts(k);if(L.length<2)return'';return `<select class='opt' data-k='${k}' onchange='chOpt(this.dataset.k,this.value)' style='flex-basis:100%'>${L.map((o,i)=>`<option value='${i}' ${(S.opt[k]||0)===i?'selected':''}>${esc(o.nombre.slice(0,48))} · $${o.precio_unidad.toLocaleString('es-CL')}/${o.unidad}</option>`).join('')}</select>`}
+const env=(k,o)=>{const c=cant(k,o);return c?` · envase ${qty(k,c)}`:' · a granel'};
+function selOpt(k,p){const L=opts(k);if(L.length<2)return'';return `<select class='opt' data-k='${k}' onchange='chOpt(this.dataset.k,this.value)' style='flex-basis:100%'>${L.map((o,i)=>`<option value='${i}' ${p.i===i?'selected':''}>${esc(o.nombre.slice(0,42))} · $${o.precio_unidad.toLocaleString('es-CL')}/${o.unidad}${env(k,o)}</option>`).join('')}</select>`}
 function blocked(d){
   const tg=d[4].split(' ');
   for(const [k,,ex,sh] of RS){if(S.rest.has(k)&&tg.includes(ex))return sh}
@@ -205,7 +212,7 @@ function listData(){
   const ag={},A=D.filter(d=>S.sel.has(d[0])),B=DB.filter(d=>S.sel.has(d[0]));
   const add=(arr,tot)=>arr.forEach(d=>Object.entries(d[3]).forEach(([k,q])=>ag[k]=(ag[k]||0)+q*fam(d)*tot/arr.length));
   add(A,14);add(B,7);
-  const rows=Object.entries(ag).map(([k,q])=>{q=ING[k][1]==='u'?Math.ceil(q):Math.ceil(q/50)*50;return [k,q,cost(k,q)]});
+  const rows=Object.entries(ag).map(([k,q])=>{q=ING[k][1]==='u'?Math.ceil(q):Math.ceil(q/10)*10;const p=plan1(k,q);return [k,q,p.cost,p]});
   return {rows,total:rows.reduce((a,r)=>a+r[2],0)};
 }
 function qty(k,q){const u=ING[k][1];
@@ -253,7 +260,7 @@ function R(keep){
     <div class="sum"><div>Total referencial<b class="${diff>0?'over':'ok'}">${fmt(total)}</b></div><div>Presupuesto<b>${fmt(S.budget)}</b></div><div>${diff>0?'Te pasas por':'Te sobran'}<b class="${diff>0?'over':'ok'}">${fmt(Math.abs(diff))}</b></div></div>
     <div class="bar"><i class="${diff>0?'o':''}" style="width:${pct}%"></i></div>
     ${diff>0?`<div class="note">Estás sobre el presupuesto. Los platos más caros son: <b>${exp.join(' y ')}</b>. Prueba cambiarlos por opciones más económicas, como las legumbres. <button class="chip" onclick="S.opt={};R()">Elegir lo más barato de cada ingrediente</button></div>`:''}
-    <div class="card" style="margin-top:12px">${['Carnes y pescados','Verduras y frutas','Despensa','Lácteos y huevos'].map(c=>{const r=rows.filter(x=>ING[x[0]][3]===c);return r.length?`<h3>${c}</h3>`+r.map(x=>`<div class="item"><input type="checkbox" id="c${x[0]}"><label for="c${x[0]}">${itemName(x[0])}</label><em>${qty(x[0],x[1])} · ${pick1(x[0])?'':'≈ '}${fmt(x[2])}</em><a href="${itemUrl(x[0])}" target="_blank" rel="noopener">Ver en Santa Isabel ↗</a>${selOpt(x[0])}</div>`).join(''):''}).join('')}</div>
+    <div class="card" style="margin-top:12px">${['Carnes y pescados','Verduras y frutas','Despensa','Lácteos y huevos'].map(c=>{const r=rows.filter(x=>ING[x[0]][3]===c);return r.length?`<h3>${c}</h3>`+r.map(x=>`<div class="item"><input type="checkbox" id="c${x[0]}"><label for="c${x[0]}">${x[3].o?(x[3].n?x[3].n+' × ':'')+esc(x[3].o.nombre):ING[x[0]][0]}</label><em>${x[3].o?'':'≈ '}${fmt(x[2])}</em><a href="${itemUrl(x[0],x[3])}" target="_blank" rel="noopener">Ver en Santa Isabel ↗</a><span class="mu" style="flex-basis:100%;font-size:.85rem;margin:0">Necesitas ${qty(x[0],x[1])}${x[3].n?` · compras ${qty(x[0],x[3].total)}${x[3].total-x[1]>0?` (sobran ${qty(x[0],x[3].total-x[1])})`:''}`:''}</span>${selOpt(x[0],x[3])}</div>`).join(''):''}).join('')}</div>
     <p class="small">Cantidades para <b>${S.adults+S.kids}</b> personas durante una semana: 14 almuerzos y cenas y 7 desayunos por persona, con las porciones personalizadas incluidas. Redondeadas hacia arriba. ${PR?`Precios de santaisabel.cl al ${PR.actualizado}. Pueden cambiar con las ofertas y el stock. Los que tienen ≈ son referenciales.`:'Los precios con ≈ son referenciales y no vienen de Santa Isabel.'} Cambia el producto de cada ingrediente en el menú que aparece bajo su nombre.</p>
     <div class="nav"><button class="btn" id="cp" onclick="copyList()">Copiar lista</button></div>`;
   }
