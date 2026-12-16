@@ -78,7 +78,7 @@ def num(texto):
 
 
 def leer(html):
-    """Saca los productos (nombre, precio, precio por kg o litro) de una página de búsqueda."""
+    """Saca los productos (nombre, precio, precio por kg o litro y tamaño del envase) de una página de búsqueda."""
     sopa = BeautifulSoup(html, "html.parser")
     vistos, productos = set(), []
     for a in sopa.select('a[href$="/p"]'):
@@ -100,26 +100,31 @@ def leer(html):
         if not p or not nombre:
             continue
         precio = num(p.group(1))
+        pesos = []
+        for m in re.finditer(r"(\d+(?:[.,]\d+)?)\s*(kg|g|l|ml|cc)\b", nombre, re.I):
+            if re.match(r"\s*drenad", nombre[m.end():], re.I):
+                continue  # "104 g drenado" no es el peso total del envase
+            f = m.group(2).lower()
+            pesos.append((float(m.group(1).replace(",", ".")) * {"kg": 1, "g": .001, "l": 1, "ml": .001, "cc": .001}[f], f))
+        cant = max(pesos)[0] if pesos else None  # tamaño del envase en kg o litros
         u = re.search(r"\$\s?([\d.]+)\s*x\s*(kg|l|lt|un)\b", texto, re.I)
+        mun = re.search(r"\b(\d+)\s*(?:un\b|un\.|unid)", nombre, re.I)
         if u:
             pu, unidad = num(u.group(1)), u.group(2).lower().replace("lt", "l")
+            if unidad == "un":
+                cant = int(mun.group(1)) if mun else None
+        elif pesos:
+            base, f = max(pesos)
+            pu, unidad = round(precio / base), ("l" if f in ("l", "ml", "cc") else "kg")
+        elif mun:
+            cant = int(mun.group(1))
+            pu, unidad = round(precio / cant), "un"
         else:
-            pesos = []
-            for m in re.finditer(r"(\d+(?:[.,]\d+)?)\s*(kg|g|l|ml|cc)\b", nombre, re.I):
-                if re.match(r"\s*drenad", nombre[m.end():], re.I):
-                    continue  # "104 g drenado" no es el peso total del envase
-                f = m.group(2).lower()
-                pesos.append((float(m.group(1).replace(",", ".")) * {"kg": 1, "g": .001, "l": 1, "ml": .001, "cc": .001}[f], f))
-            if pesos:
-                base, f = max(pesos)
-                pu, unidad = round(precio / base), ("l" if f in ("l", "ml", "cc") else "kg")
-            else:
-                m = re.search(r"\b(\d+)\s*(?:un\b|un\.|unid)", nombre, re.I)
-                if not m:
-                    continue
-                pu, unidad = round(precio / int(m.group(1))), "un"
+            continue
+        if re.search(r"aprox", nombre, re.I):
+            cant = None  # se vende por pieza de peso variable: se trata como "a granel"
         url = h if h.startswith("http") else BASE + h
-        productos.append({"nombre": nombre, "precio": precio, "unidad": unidad, "precio_unidad": pu, "url": url})
+        productos.append({"nombre": nombre, "precio": precio, "unidad": unidad, "precio_unidad": pu, "cantidad": cant, "url": url})
     return productos
 
 
@@ -140,7 +145,7 @@ def normalizar(id_, p):
     if esperada == "kg" and p["unidad"] == "un" and id_ in PESO_UN:
         p = dict(p)
         p["precio_unidad"] = round(p["precio_unidad"] * 1000 / PESO_UN[id_])
-        p["unidad"], p["estimado"] = "kg", True
+        p["unidad"], p["estimado"], p["cantidad"] = "kg", True, None
         return p
     return None
 
