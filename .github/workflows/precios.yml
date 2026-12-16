@@ -1,0 +1,30 @@
+name: Actualizar precios
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 11 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  precios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: Probar una búsqueda
+        run: python precios.py --prueba "pollo"
+      - name: Consultar todos los ingredientes
+        run: python precios.py
+      - name: Guardar precios.json
+        run: |
+          git config user.name "precios-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add precios.json
+          git diff --staged --quiet || git commit -m "Actualizar precios"
+          git push
