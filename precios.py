@@ -28,25 +28,26 @@ BUSQUEDAS = [
     ("res", "posta negra vacuno", ["posta", "lomo", "punta", "asiento", "sobrecostilla", "plateada"], ["hamburguesa"]),
     ("cerdo", "chuleta de cerdo", ["chuleta"], []),
     ("merluza", "merluza", ["merluza"], ["apanad", "hamburguesa"]),
-    ("salmon", "salmon", ["salmon"], ["ahumad", "apanad", "hamburguesa"]),
+    ("salmon", "salmon", ["salmon"], ["ahumad", "apanad", "hamburguesa", "nugget", "croqueta", "sashimi"]),
     ("atun", "atun", ["atun"], ["gato", "perro", "mascota"]),
     ("papa", "papas", ["papa"], ["frita", "prefrita", "pure", "snack", "chips", "bastones", "rustica"]),
     ("zanahoria", "zanahoria", ["zanahoria"], ["jugo", "snack"]),
     ("cebolla", "cebolla", ["cebolla"], ["frita", "snack", "polvo"]),
     ("tomate", "tomate", ["tomate"], ["salsa", "pasta", "pelado", "pure", "seco", "triturado", "ketchup", "jugo"]),
-    ("zapallo", "zapallo", ["zapallo"], ["crema", "sopa"]),
-    ("choclo", "choclo", ["choclo"], ["crema", "snack", "lata", "conserva", "cremoso"]),
-    ("brocoli", "brocoli", ["brocoli"], ["crema"]),
-    ("espinaca", "espinaca", ["espinaca"], ["crema"]),
-    ("pimenton", "pimenton", ["pimenton"], ["molido", "polvo", "salsa", "merken"]),
+    ("zapallo", "zapallo", ["zapallo"], ["crema", "sopa", "italiano"]),
+    ("choclo", "choclo", ["choclo"], ["crema", "snack", "lata", "conserva", "cremoso", "cocido"]),
+    ("brocoli", "brocoli", ["brocoli"], ["crema", "sopa", "pizza"]),
+    ("brocoli", "brócoli", ["brocoli"], ["crema", "sopa", "pizza"]),
+    ("espinaca", "espinaca", ["espinaca"], ["crema", "tallarin", "pasta", "fideo", "ravioli", "canelon", "pizza", "empanada", "sopa"]),
+    ("pimenton", "pimenton", ["pimenton"], ["molido", "polvo", "salsa", "merken", "mix"]),
     ("palta", "palta", ["palta"], ["pasta", "guacamole", "aceite"]),
     ("platano", "platano", ["platano"], ["chips", "snack", "harina", "deshidrat"]),
     ("arroz", "arroz grado 1", ["arroz"], ["preparado", "fideo", "galleta", "leche", "cereal", "integral", "crocante"]),
     ("fideos", "fideos espagueti", ["espagueti", "spaghetti", "tallarin", "fideo"], ["arroz", "sin gluten", "instantane"]),
-    ("lentejas", "lentejas", ["lenteja"], ["sopa", "crema", "galleta"]),
-    ("porotos", "porotos", ["poroto"], ["negro", "verde", "lata", "conserva"]),
-    ("negros", "porotos negros", ["poroto negro"], ["lata", "conserva"]),
-    ("garbanzos", "garbanzos", ["garbanzo"], ["hummus", "snack", "lata"]),
+    ("lentejas", "lentejas", ["lenteja"], ["sopa", "crema", "galleta", "lista", "listo", "drenad", "lata", "cocid", "conserva"]),
+    ("porotos", "porotos", ["poroto"], ["negro", "verde", "lata", "conserva", "lista", "listo", "drenad", "cocid"]),
+    ("negros", "porotos negros", ["negro"], ["arroz", "te ", "pimienta", "chocolate", "lata", "conserva", "lista", "listo", "drenad", "cocid", "aceituna", "gato"]),
+    ("garbanzos", "garbanzos", ["garbanzo"], ["hummus", "snack", "lata", "lista", "listo", "drenad", "cocid", "conserva", "harina"]),
     ("avena", "avena", ["avena"], ["galleta", "barra", "leche", "bebida", "cereal"]),
     ("quinoa", "quinoa", ["quinoa"], ["galleta", "barra", "snack"]),
     ("pan", "pan de molde", ["pan de molde"], []),
@@ -101,13 +102,20 @@ def leer(html):
         if u:
             pu, unidad = num(u.group(1)), u.group(2).lower().replace("lt", "l")
         else:
-            m = re.search(r"(\d+(?:[.,]\d+)?)\s*(kg|g|l|ml|cc)\b", nombre, re.I)
-            if not m:
-                continue
-            cant = float(m.group(1).replace(",", "."))
-            f = m.group(2).lower()
-            base = cant * {"kg": 1, "g": .001, "l": 1, "ml": .001, "cc": .001}[f]
-            pu, unidad = round(precio / base), ("l" if f in ("l", "ml", "cc") else "kg")
+            pesos = []
+            for m in re.finditer(r"(\d+(?:[.,]\d+)?)\s*(kg|g|l|ml|cc)\b", nombre, re.I):
+                if re.match(r"\s*drenad", nombre[m.end():], re.I):
+                    continue  # "104 g drenado" no es el peso total del envase
+                f = m.group(2).lower()
+                pesos.append((float(m.group(1).replace(",", ".")) * {"kg": 1, "g": .001, "l": 1, "ml": .001, "cc": .001}[f], f))
+            if pesos:
+                base, f = max(pesos)
+                pu, unidad = round(precio / base), ("l" if f in ("l", "ml", "cc") else "kg")
+            else:
+                m = re.search(r"\b(\d+)\s*(?:un\b|un\.|unid)", nombre, re.I)
+                if not m:
+                    continue
+                pu, unidad = round(precio / int(m.group(1))), "un"
         url = h if h.startswith("http") else BASE + h
         productos.append({"nombre": nombre, "precio": precio, "unidad": unidad, "precio_unidad": pu, "url": url})
     return productos
@@ -116,6 +124,23 @@ def leer(html):
 def sirve(nombre, debe, no):
     t = n(nombre)
     return (not debe or any(w in t for w in debe)) and not any(w in t for w in no)
+
+
+ESPERADA = {"leche": "l", "huevo": "un"}  # unidad que usa la página (por defecto kg)
+PESO_UN = {"cebolla": 200, "choclo": 250, "limon": 100, "manzana": 180, "palta": 200}  # gramos por unidad (aproximado)
+
+
+def normalizar(id_, p):
+    """Deja todos los precios en la misma unidad que usa la página."""
+    esperada = ESPERADA.get(id_, "kg")
+    if p["unidad"] == esperada:
+        return p
+    if esperada == "kg" and p["unidad"] == "un" and id_ in PESO_UN:
+        p = dict(p)
+        p["precio_unidad"] = round(p["precio_unidad"] * 1000 / PESO_UN[id_])
+        p["unidad"], p["estimado"] = "kg", True
+        return p
+    return None
 
 
 def buscar(consulta):
@@ -142,6 +167,7 @@ def todo():
     for i, (id_, consulta, debe, no) in enumerate(BUSQUEDAS):
         try:
             productos = [p for p in leer(buscar(consulta)) if sirve(p["nombre"], debe, no)]
+            productos = [q for q in (normalizar(id_, p) for p in productos) if q]
         except Exception as e:
             print(f"[{id_}] error en '{consulta}': {e}")
             productos = []
@@ -163,7 +189,7 @@ def todo():
         op = [x for x in salida.get(id_, []) if x["variante"] == consulta]
         if op:
             m = min(op, key=lambda x: x["precio_unidad"])
-            lineas.append(f"{id_} | {consulta} | {m['nombre'][:55]} | ${m['precio_unidad']}/{m['unidad']}")
+            lineas.append(f"{id_} | {consulta} | {m['nombre'][:55]} | ${m['precio_unidad']}/{m['unidad']}{' (estimado)' if m.get('estimado') else ''}")
         else:
             lineas.append(f"{id_} | {consulta} | SIN RESULTADOS")
     open("resumen.txt", "w", encoding="utf-8").write("\n".join(lineas) + "\n")
